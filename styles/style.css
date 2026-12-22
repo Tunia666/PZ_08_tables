@@ -1,6 +1,61 @@
-body { margin: 0; font-family: Arial, sans-serif; color: #222; }
-.page { max-width: 900px; margin: 0 auto; padding: 48px 24px; }
-table { width: 100%; border-collapse: collapse; }
-th, td { border: 1px solid #aaa; padding: 12px; text-align: left; }
-caption { margin-bottom: 12px; font-weight: 700; }
-thead { background: #ececec; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #222;
+}
+
+.page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 48px 24px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  border: 1px solid #aaa;
+  padding: 12px;
+  text-align: left;
+  vertical-align: middle;
+}
+
+caption {
+  margin-bottom: 12px;
+  font-weight: 700;
+  text-align: left;
+}
+
+thead {
+  background: #ececec;
+}
+
+thead th {
+  text-align: center;
+}
+
+tbody tr:nth-child(even) {
+  background: #f6f6f6;
+}
+
+tbody tr:hover {
+  background: #dbeafe;
+  color: #222;
+}
+
+.maintenance {
+  text-align: center;
+  font-style: italic;
+}
+
+tfoot {
+  background: #ececec;
+  font-weight: 700;
+}
+
+.summary-value {
+  text-align: center;
+}

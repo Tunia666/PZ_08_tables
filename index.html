@@ -9,7 +9,47 @@
 <body>
   <main class="page">
     <h1>Расписание компьютерной лаборатории</h1>
-    <!-- Создайте здесь семантическую таблицу по заданию -->
+    <table>
+      <caption>Расписание занятий и свободных окон компьютерной лаборатории на неделю</caption>
+      <thead>
+        <tr>
+          <th scope="col">День</th>
+          <th scope="col">09:00–10:30</th>
+          <th scope="col">10:40–12:10</th>
+          <th scope="col">12:40–14:10</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">Понедельник</th>
+          <td>Веб-разработка</td>
+          <td>Свободно</td>
+          <td>Базы данных</td>
+        </tr>
+        <tr>
+          <th scope="row">Вторник</th>
+          <td>Алгоритмы</td>
+          <td>Свободно</td>
+          <td>Свободно</td>
+        </tr>
+        <tr>
+          <th scope="row">Среда</th>
+          <td colspan="3" class="maintenance">Техническое обслуживание</td>
+        </tr>
+        <tr>
+          <th scope="row">Четверг</th>
+          <td>Компьютерные сети</td>
+          <td>Свободно</td>
+          <td>Практикум по Git</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <th scope="row" colspan="3">Количество свободных окон</th>
+          <td class="summary-value">4</td>
+        </tr>
+      </tfoot>
+    </table>
   </main>
 </body>
 </html>
